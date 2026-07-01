@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A modern, offline-capable teacher's dashboard for managing student attendance." />
+    <title>AttendPro · Teacher Attendance Dashboard</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+    <!-- Chart.js (data visualisation) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+    <!-- Lucide (icons) -->
+    <script defer src="https://cdn.jsdelivr.net/npm/lucide@0.454.0/dist/umd/lucide.min.js"></script>
+    <!-- Compiled application (TypeScript -> dist/app.js) -->
+    <script type="module" src="dist/app.js"></script>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Sidebar navigation (populated by app.ts) -->
+      <aside id="sidebar" class="sidebar" aria-label="Primary navigation"></aside>
+
+      <!-- Dimming scrim for the mobile drawer -->
+      <div id="scrim" class="scrim" aria-hidden="true"></div>
+
+      <!-- Main content area (view router paints here) -->
+      <main id="view" class="view" role="main"></main>
+    </div>
+
+    <noscript>
+      <p style="padding:2rem;text-align:center">
+        This dashboard requires JavaScript. Please enable it to manage attendance.
+      </p>
+    </noscript>
+  </body>
+</html>
